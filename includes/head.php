@@ -14,7 +14,7 @@
 <link media="screen" href="script/fancybox/jquery.fancybox.css" rel="stylesheet preload" as="style" />
 <link media="screen" href="script/slick/slick-theme.css" rel="stylesheet" rel="preload" as="style" />
 <link media="screen" href="script/slick/slick.css" rel="stylesheet" rel="preload" as="style" />
-<link media="screen" href="style/sty.less?t=<?php echo time(); ?>" rel="stylesheet/less" as="style" />
+<link media="screen" href="style/style.css" rel="stylesheet" rel="preload" as="style" />
 
 <script src="script/less.min.js" type="text/javascript"></script>
 <script src="script/jquery.js" type="text/javascript"></script>

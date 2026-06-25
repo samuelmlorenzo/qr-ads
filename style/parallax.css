@@ -1,0 +1,95 @@
+:root {
+  --scale: 0.15;
+}
+
+@media (prefers-reduced-motion) {
+  :root {
+    --scale: 0;
+  }
+}
+
+.parallax-wrapper {
+  padding-top: 0px;
+  padding-bottom: 0px;
+  transform-origin: center top;
+  transform: scaleY(calc(1 - var(--scale)));
+}
+
+.parallax-wrapper > * {
+  transform-origin: center top;
+  transform: scaleY(calc(1 / (1 - var(--scale))));
+}
+
+.parallax-inner {
+  position: relative;
+  /*margin: -50vh auto 0;*/
+  margin: -100vh auto 0;
+  /*
+  padding-top: 100px;
+  padding-bottom: 100px;
+  */
+}
+
+/*
+.parallax-inner > * + * {
+  margin-top: 2rem;
+}
+*/
+
+.image-container {
+  position: sticky;
+  top: 0;
+  /*width: 100vw;*/
+  /*height: 100vh;*/
+  min-height: calc(100vh + 200px);
+  z-index: -2;
+
+  margin-bottom: -125px;
+}
+
+.image-container img {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/*
+.image-container::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  //height: 50%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    hsla(5, 15%, 5%, 0) 0%,
+    hsla(5, 15%, 5%, 0.013) 8.1%,
+    hsla(5, 15%, 5%, 0.049) 15.5%,
+    hsla(5, 15%, 5%, 0.104) 22.5%,
+    hsla(5, 15%, 5%, 0.175) 29%,
+    hsla(5, 15%, 5%, 0.259) 35.3%,
+    hsla(5, 15%, 5%, 0.352) 41.2%,
+    hsla(5, 15%, 5%, 0.45) 47.1%,
+    hsla(5, 15%, 5%, 0.55) 52.9%,
+    hsla(5, 15%, 5%, 0.648) 58.8%,
+    hsla(5, 15%, 5%, 0.741) 64.7%,
+    hsla(5, 15%, 5%, 0.825) 71%,
+    hsla(5, 15%, 5%, 0.896) 77.5%,
+    hsla(5, 15%, 5%, 0.951) 84.5%,
+    hsla(5, 15%, 5%, 0.987) 91.9%,
+    hsl(5, 15%, 5%) 100%
+  );
+}
+*/
+
+@keyframes fadein {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
